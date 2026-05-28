@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Tab</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: "Roboto Mono", monospace;
+            background-color: #141414;
+            color: #ffffff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 15px;
+        }
+        /* Dashboard Layout Grid */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 4fr 2fr;
+            grid-template-rows: 3fr 4fr 1fr;
+            gap: 10px;
+            height: calc(100vh - 30px);
+            flex-grow: 1;
+        }
+        .card {
+            background: #252525;
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            flex-grow: 1;
+        }
+        .calendar { grid-row: span 2; }
+        .upcoming { grid-row: span 2; }
+
+
+    </style>
+</head>
+<body>
+    <div class="dashboard-grid">
+        <div class="card calendar">
+            <iframe src="https://calendar.google.com/calendar/embed?height=NaN&wkst=1&ctz=America%2FChicago&showTitle=0&showPrint=0&mode=WEEK&src=YnJhZHl3a2xvZWtAZ21haWwuY29t&src=Njk1ZTM4NzBhNDc0YjdmYTZkYTE0ZDM1YzliYmZiMGZkMGFkYmE0NTQ3ZTVmNmIxYzgyMzBjNjE4ZTFkMDlhNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=NzBpOTBkNzdwY24wMzU0ZWVtaTJkZGVidXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=OGNkNGI0YjNiNjg2NTNkYTk0YWNjNDI4ZGU2MGIxYjIxMDE3ZmIyOGY4MDk5MjgxMzIwZDE1MDJlN2U3NTEzOUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=OTEyYzZhNWUwZDk1ZTliOTkyNjYwNTQwNmZjZDA1NGEyNGZhNGViMmY2NDFmNmE3OTA5NzYwNWJhY2E3MjRlMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=OTQ5YjU5ZWRjNDYzZTIwY2NlNzdjNTRlZDNmMTUyMDU1MzRkYTdiMThkZmUxYjA4MzIxYTZmMjAyMzNhZGVlNUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23002fff&color=%237cb342&color=%23c7c7c7&color=%23f09300&color=%23211554&color=%233f51b5" style="border:solid 1px #777" frameborder="0" scrolling="no"></iframe>        
+        </div>
+        <div class="card">
+            <iframe src="https://ticktick.com/webapp/#p/inbox/tasks"></iframe>
+        </div>
+        <div class="card upcoming">
+            <iframe src="https://ticktick.com/webapp/#q/week/tasks"></iframe>
+        </div>
+
+        <div class="card">
+            <a class="weatherwidget-io" href="https://forecast7.com/en/44d98n93d27/minneapolis/?unit=us" data-label_1="MINNEAPOLIS" data-label_2="WEATHER" data-font="Roboto" data-days="5" data-theme="dark" data-basecolor="#1c1c1c" data-accent="rgba(255, 255, 255, 0)" >MINNEAPOLIS WEATHER</a>
+            <script>
+            !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+            </script>
+        </div>
+    </div>
+
+</body>
+</html>
